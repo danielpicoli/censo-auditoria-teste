@@ -1,0 +1,1 @@
+export const config={apiKey:"AIzaSyCie6jHcyn0SCWIAPhbttpxwL1o_0qElL8",authDomain:"censo-bosque-auditoria-teste.firebaseapp.com",projectId:"censo-bosque-auditoria-teste",storageBucket:"censo-bosque-auditoria-teste.firebasestorage.app",messagingSenderId:"310992058709",appId:"1:310992058709:web:7ed4cdde348c117681d7dc"};
